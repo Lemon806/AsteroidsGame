@@ -9,7 +9,7 @@ class Spaceship extends Floater
     myCenterY=250;
     myXspeed=0;
     myYspeed=0;
-    myPointDirection=0;a
+    myPointDirection=0;
   }
   public void hyperspace(){
     myXspeed=0;
