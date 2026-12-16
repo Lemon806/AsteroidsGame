@@ -29,7 +29,6 @@ public void draw()
       rocks.remove(i);
       i--;
     }
-  }
   for(int i=0;i<shots.size();i++){
     shots.get(i).move();
     shots.get(i).show();
