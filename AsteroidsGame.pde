@@ -54,7 +54,7 @@ public void keyPressed(){
     bob.accelerate(0.2);
   } else if (key=='h'){
     bob.hyperspace();
-  } else if (key==' '){
+  } else if (key==32){
     shots.add(new Bullet(bob));
 
 
