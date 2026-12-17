@@ -1,6 +1,7 @@
 Spaceship bob;
 Star[] nightSky = new Star[200];
 ArrayList <Asteroid> rocks = new ArrayList<Asteroid>();
+ArrayList <Bullet> shots= new ArrayList<Bullet>();
 {
   size(500,500);
   bob= new Spaceship();
@@ -28,8 +29,6 @@ public void draw()
       i--;
     }
   for(int i=0;i<shots.size();i++){
-ArrayList <Bullet> shots= new ArrayList<Bullet>();
-public void setup() 
     shots.get(i).move();
     shots.get(i).show();
   }
