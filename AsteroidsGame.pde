@@ -43,7 +43,6 @@ public void draw()
       }
     }
   }
-}
 public void keyPressed(){
   if (key=='a'){
     bob.turn(-10);
